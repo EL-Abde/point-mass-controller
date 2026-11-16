@@ -41,15 +41,15 @@ cd point-mass-controller
 pip install -r requirements.txt
 ```
 
-## 📦 Dependencies
+## Dependencies
 
 Python ≥ 3.10, NumPy, Matplotlib, SciPy, Stable-Baselines3, Jupyter.
 
-## 📄 License
+## License
 
 MIT — see [LICENSE](LICENSE).
 
-## 🙏 References
+## References
 
 - [Stable-Baselines3](https://stable-baselines3.readthedocs.io/)
 - [Gymnasium](https://gymnasium.farama.org/)
